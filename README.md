@@ -1,4 +1,4 @@
-# Hi, I'm Jay Shanma 👋
+# Hi, I'm Jay Shanma 
 
 ### Aspiring Data Analyst | BCA Data Science Graduate
 
